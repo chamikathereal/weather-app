@@ -28,10 +28,12 @@
     "web-vitals": "^2.1.0"
   },
   "scripts": {
-    "start": "node init && react-scripts start",
-    "build": "node init && react-scripts build",
+    "start": "react-scripts start",
+    "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "prestart": "node scripts/security-guard.mjs",
+    "prebuild": "node scripts/security-guard.mjs"
   },
   "eslintConfig": {
     "extends": [
